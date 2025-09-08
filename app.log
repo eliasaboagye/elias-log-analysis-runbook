@@ -1,0 +1,8 @@
+{"ts":"2025-09-07T09:58:00.000Z","level":"INFO","endpoint":"/api/v1/items","latency_ms":120,"message":"request completed"}
+{"ts":"2025-09-07T09:58:01.000Z","level":"INFO","endpoint":"/api/v1/items","latency_ms":110,"message":"request completed"}
+{"ts":"2025-09-07T09:58:02.000Z","level":"WARN","endpoint":"/api/v1/items","latency_ms":350,"message":"slow request"}
+{"ts":"2025-09-07T10:05:01.000Z","level":"ERROR","endpoint":"/api/v1/items","latency_ms":2000,"message":"DB_TIMEOUT: connection timeout"}
+{"ts":"2025-09-07T10:05:02.000Z","level":"ERROR","endpoint":"/api/v1/items","latency_ms":2100,"message":"DB_TIMEOUT: connection timeout"}
+{"ts":"2025-09-07T10:05:06.000Z","level":"ERROR","endpoint":"/api/v1/items","latency_ms":2500,"message":"DB_POOL_EXHAUSTED: cannot acquire connection"}
+{"ts":"2025-09-07T10:05:08.000Z","level":"ERROR","endpoint":"/api/v1/items","latency_ms":3000,"message":"Unhandled exception: OutOfMemoryError"}
+{"ts":"2025-09-07T10:06:00.000Z","level":"INFO","endpoint":"/api/v1/items","latency_ms":115,"message":"request completed"}
